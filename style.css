@@ -1,0 +1,154 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #FFF4C2;
+    color: #30291C;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: #FFFFFF;
+    width: 440px;
+    max-width: 100%;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    color: #D39B09;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+}
+
+h1 {
+    font-size: 28px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.subtitle {
+    color: #817B70;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    height: 48px;
+    padding: 12px 15px;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+}
+
+input:focus {
+    border-color: #D39B09;
+    box-shadow: 0 0 0 3px #FFF4C2;
+}
+
+input::placeholder {
+    color: #999999;
+}
+
+.btn {
+    width: 100%;
+    height: 48px;
+    background-color: #FACC15;
+    color: #30291C;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #EAB308;
+}
+
+.switch-page {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 22px;
+}
+
+.switch-page a {
+    color: #A67700;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.switch-page a:hover {
+    text-decoration: underline;
+}
+
+
+.error-message {
+    background-color: #FEE2E2;
+    color: #B91C1C;
+    border: 1px solid #FECACA;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.success-message {
+    background-color: #DCFCE7;
+    color: #166534;
+    border: 1px solid #BBF7D0;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+
+.profile-info {
+    background-color: #FFFBEB;
+    border: 1px solid #FDE68A;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    overflow-wrap: anywhere;
+}
+
+.profile-info p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.profile-info strong {
+    color: #A67700;
+}
