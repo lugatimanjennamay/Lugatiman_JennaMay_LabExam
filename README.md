@@ -37,7 +37,7 @@ yellow-themed interface.
 
 ## Screen Recording
 
-[Watch System Demonstration](recording/demo.mp4)
+[Watch System Demonstration](demo.mp4)
 
 ## How to Run the System
 
